@@ -1,0 +1,58 @@
+# Build results
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio temporary files, build results, and
+# user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.ldb
+*.log
+
+# Rider and ReSharper
+.idea/
+*.sln.iml
+*.dotCover
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio database files
+*.mdf
+*.ldf
+*.dbmdl
+*.bak
+*.sqlserver* 
+
+# Test and package output
+TestResults/
+*.nupkg
+*.snupkg
+
+# MonoDevelop
+*.userprefs
+
+# Rider
+*.sln.iml
+
+# VS Code workspace settings
+.vscode/
+
+# Node and temp files
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# JetBrains IDEs
+*.iml
